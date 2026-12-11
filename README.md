@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎉 Congratulations KhalMKR! 🎉
+# 🎉 Congratulations cutieziqs! 🎉
 
 <img src="https://octodex.github.com/images/welcometocat.png" height="200px" />
 
